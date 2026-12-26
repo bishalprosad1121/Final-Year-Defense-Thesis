@@ -2,9 +2,19 @@
 
 This repository contains the end-to-end 3-cell Jupyter Notebook (`1.ipynb`) and pipeline code for the CSE 4100 thesis project at Varendra University.
 
+## Dataset
+The dataset used in this study is publicly archived on Zenodo:
+
+- **Dataset Link:** [https://zenodo.org/records/15522606](https://zenodo.org/records/15522606)
+
+Dataset details:
+- Multi-temporal Sentinel-1 SAR (VV/VH) GeoTIFF patches
+- Paired binary flood ground-truth masks
+- Geo-cropped to the Sunamganj Haor region (`90.80–91.70°E, 24.70–25.30°N`)
+
 ## Project Overview
 - **Study Area:** Sylhet–Sunamganj Haor Region, Bangladesh (~10,000 km² wetland system)
-- **Input Data:** Multi-temporal Sentinel-1 SAR (VV/VH) + Sentinel-2 optical bands, geo-cropped to the Sunamganj Haor bounding box (`90.80–91.70°E, 24.70–25.30°N`)
+- **Input Data:** Multi-temporal Sentinel-1 SAR (VV/VH) + Sentinel-2 optical bands
 - **Task:** Joint pixel-level flood inundation mapping, region-level severity estimation, and short-horizon flood forecasting
 - **Model:** `FloodThesisModel` — a band-adaptive 3-head deep neural network built on a ResNet-34 U-Net backbone with a spatial ConvGRU forecast head
 
